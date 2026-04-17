@@ -32,7 +32,7 @@ const UNITS_MAP: Record<string, string[]> = {
 
 @Injectable({ providedIn: 'root' })
 export class MeasurementService {
-  private readonly BASE = 'http://localhost:5174/api/quantitymeasurement';
+  private readonly BASE = 'https://quantitymeasurementapp-n7o7.onrender.com';
 
   constructor(private http: HttpClient) {}
 
