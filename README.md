@@ -1,1 +1,0 @@
-# Quantity Measurment App Frontend
